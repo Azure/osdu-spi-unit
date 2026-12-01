@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.1](https://github.com/Azure/osdu-spi-unit/compare/v2.0.0...v2.0.1) (2026-12-01)
+
+
+### 🐛 Bug Fixes
+
+* **azure:** Restore trailing slash handling before security ([4008937](https://github.com/Azure/osdu-spi-unit/commit/4008937eef8053f78380b2bd13f8cf8d8419afa8))
+* **azure:** Restore trailing slash matching ([3b01078](https://github.com/Azure/osdu-spi-unit/commit/3b0107890e05770d6adf350a2fa3991cb8a6e204))
+
 ## [2.0.0](https://github.com/Azure/osdu-spi-unit/compare/v1.4.0...v2.0.0) (2026-12-01)
 
 
