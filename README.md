@@ -9,6 +9,9 @@
 
 Unit serves the OSDU units of measure catalog: it looks up units, measurements, and unit systems, and returns the parameters that convert a value from one unit to another.
 
+> [!NOTE]
+> Version 2.0.0 aligns version numbers across the OSDU SPI service repositories. The major bump does not by itself mark a breaking change.
+
 ## At a glance
 
 | | |
