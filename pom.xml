@@ -35,7 +35,7 @@
              Wired via explicit dependencyManagement below; the Spring Boot BOM otherwise wins with an older version. -->
         <log4j.version>2.25.5</log4j.version>
         <!-- Boot 4 uses Tomcat 11. Keep 11.0.26, above the Boot 4.0.9 default 11.0.24. -->
-        <tomcat.version>11.0.27</tomcat.version>
+        <tomcat.version>11.0.29</tomcat.version>
         <!-- CVE-2026-59889, GHSA-mhm7-754m-9p8w, CVE-2026-54515: jackson-databind < 2.21.5.
              Spring Boot 4 serves JSON with Jackson 3; Jackson 2 remains for swagger-core and third-party libraries. -->
         <jackson2.version>2.21.8</jackson2.version>
